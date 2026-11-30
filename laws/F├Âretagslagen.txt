@@ -1,0 +1,158 @@
+FÖRETAGSLAGEN
+Lag om bildande, registrering och bedrivande av näringsverksamhet i Avalon
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel I. Allmänna bestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 1. Lagens syfte
+Denna lag reglerar bildandet, registreringen, ägandet och bedrivandet av företag inom staten Avalon.
+
+§ 2. Tillåtna företagsformer
+Näringsverksamhet får bedrivas i följande företagsformer:
+  1. Enskild firma (EF).
+  2. Aktiebolag (AB).
+  3. Handelsbolag (HB).
+
+§ 3. Rätt att bedriva näringsverksamhet
+För att bilda, äga eller bedriva ett företag krävs att personen:
+  1. Är medborgare i Avalon.
+  2. Har varit medborgare i Avalon under minst tre sammanhängande månader.
+  3. Inte har näringsförbud.
+  4. Inte är anställd vid ett statligt bolag som konkurrerar med den aktuella verksamheten.
+
+§ 4. Företagsregistrering
+Samtliga företag ska registreras hos den myndighet som staten utser.
+Registreringen ska innehålla företagsnamn, företagsform, ägare samt verksamhetens huvudsakliga inriktning.
+Ett företag får inte bedriva näringsverksamhet innan registreringen har godkänts.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel II. Enskild firma
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 5. Bildande av enskild firma
+En enskild firma får bildas av en fysisk person som uppfyller kraven i 3 §.
+
+§ 6. Startkapital
+Det finns inget krav på startkapital för en enskild firma.
+
+§ 7. Ägaransvar
+Ägaren ansvarar personligen för den enskilda firmans verksamhet, skulder och förpliktelser.
+
+§ 8. Ägande och beslut
+Ägaren har ensam beslutanderätt över verksamheten och ansvarar för dess drift.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel III. Aktiebolag
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 9. Bildande av aktiebolag
+Ett aktiebolag får bildas av en eller flera personer som uppfyller kraven i 3 §.
+
+§ 10. Aktiekapital
+Vid bildandet av ett aktiebolag ska ett aktiekapital om minst 128 diamanter (kr) tillföras bolaget.
+Aktiekapitalet ska finnas tillgängligt i bolaget och får inte utgöra ett fiktivt kapital.
+
+§ 11. Styrelse
+Ett aktiebolag ska ha minst:
+  1. En styrelseledamot.
+  2. En styrelsesuppleant.
+Styrelseledamoten ska vara en fysisk person.
+
+§ 12. Styrelsesuppleant
+En styrelsesuppleant får vara antingen en fysisk person eller en juridisk person, inklusive ett annat aktiebolag.
+Styrelsesuppleanten ska kunna träda in när ordinarie styrelseledamot inte kan fullgöra sitt uppdrag.
+
+§ 13. Styrelsens ansvar
+Styrelsen ansvarar för bolagets organisation, förvaltning och övergripande verksamhet.
+
+§ 14. Bolagets ansvar
+Ett aktiebolag är en egen juridisk person. Bolaget ansvarar för sina skulder och förpliktelser med sina egna tillgångar.
+Aktieägare ansvarar inte personligen för bolagets skulder enbart genom sitt ägande.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel IV. Handelsbolag
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 15. Bildande av handelsbolag
+Ett handelsbolag får bildas av minst två bolagsmän som uppfyller kraven i 3 §.
+
+§ 16. Startkapital
+Det finns inget krav på startkapital för ett handelsbolag.
+
+§ 17. Bolagsmän
+Bolagsmännen ska gemensamt bedriva handelsbolagets verksamhet enligt överenskommelse.
+
+§ 18. Ansvar
+Bolagsmännen ansvarar personligen och solidariskt för handelsbolagets skulder och förpliktelser.
+
+§ 19. Beslut och förvaltning
+Om inte bolagsmännen har kommit överens om annat har varje bolagsman rätt att delta i förvaltningen av handelsbolaget.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel V. Skatter och avgifter
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 20. Allmän skattefrihet
+Företag i Avalon är befriade från skatt på sin näringsverksamhet.
+Det finns ingen generell bolagsskatt, inkomstskatt eller annan återkommande företagsskatt enligt denna lag.
+
+§ 21. Försäljning till staten
+När ett företag säljer varor eller tjänster till staten Avalon eller ett statligt ägt bolag ska moms betalas till Skatteverket.
+Momsen uppgår till 2 diamanter per 16 diamanter (kr) av köpesumman, motsvarande 12,5 procent.
+
+§ 22. Momsberäkning
+Momsen ska beräknas på det totala belopp som staten eller det statliga bolaget betalar för varan eller tjänsten.
+
+Exempel:
+┌────────────────┬──────────────┬────────────────┐
+│ Köpesumma      │ Moms         │ Totalt         │
+├────────────────┼──────────────┼────────────────┤
+│ 16 diamanter   │ 2 diamanter  │ 18 diamanter   │
+│ 32 diamanter   │ 4 diamanter  │ 36 diamanter   │
+│ 64 diamanter   │ 8 diamanter  │ 72 diamanter   │
+│ 128 diamanter  │ 16 diamanter │ 144 diamanter  │
+└────────────────┴──────────────┴────────────────┘
+
+§ 23. Redovisning av moms
+Företaget ansvarar för att redovisa och betala in momsen till Skatteverket.
+Moms får inte behållas av företaget eller användas som företagets egna intäkter.
+
+§ 24. Försäljning till privatpersoner och privata företag
+Försäljning mellan privata aktörer omfattas inte av moms enligt denna lag.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VI. Näringsförbud och tillsyn
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 25. Näringsförbud
+Den som har näringsförbud får inte bilda, äga eller bedriva ett företag i Avalon.
+
+§ 26. Konkurrens med statliga bolag
+En person som är anställd vid ett statligt bolag får inte bilda, äga eller bedriva ett företag som konkurrerar med det statliga bolagets verksamhet.
+
+§ 27. Tillsyn
+Den myndighet som staten utser ansvarar för tillsyn över att företag följer denna lag.
+Myndigheten får begära in uppgifter om företagsregistrering, ägarförhållanden och momsredovisning.
+
+§ 28. Överträdelse
+Om ett företag bryter mot denna lag får ansvarig myndighet besluta om:
+  1. Skriftlig varning.
+  2. Krav på rättelse.
+  3. Tillfälligt verksamhetsförbud.
+  4. Avregistrering av företaget.
+  5. Näringsförbud för ansvariga personer, om överträdelsen är allvarlig.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VII. Ikraftträdande
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 29. Ikraftträdande
+Denna lag träder i kraft omedelbart.

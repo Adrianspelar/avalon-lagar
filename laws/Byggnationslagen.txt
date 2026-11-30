@@ -1,0 +1,101 @@
+BYGGNATIONSLAGEN
+Lag om byggnation, markanvändning och bygglov inom staten Avalon
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel I. Allmänna bestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 1. Lagens syfte
+Denna lag reglerar byggnation, markanvändning, bygglov och krav på konstruktioner inom staten Avalon i syfte att främja ordnad stadsutveckling, säkerhet och hänsyn till andra medborgare.
+
+§ 2. Tillämpningsområde
+Lagen gäller all byggnation och markanvändning inom Avalons territorium, inklusive privata tomter, offentliga ytor och gemensamma områden.
+
+§ 3. Definitioner
+I denna lag avses med:
+  1. Byggnad: varje konstruktion som är avsedd att användas för boende, verksamhet, lagring eller annat ändamål.
+  2. Tomt: ett avgränsat markområde som lagligen tillhör en person eller organisation.
+  3. Bygglov: ett skriftligt tillstånd utfärdat av behörig myndighet för att uppföra eller väsentligt ändra en byggnad.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel II. Bygglov och tillstånd
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 4. Bygglovsplikt
+Bygglov krävs för alla byggnader som överstiger höjden Y=150.
+Bygglov krävs även för byggnader under denna höjd om de bedöms kunna påverka allmän ordning, trafik, utsikt eller grannars förhållanden i väsentlig mån.
+
+§ 5. Ansökan om bygglov
+Ansökan om bygglov ska lämnas till riksdagen eller den myndighet som staten utser.
+Ansökan ska innehålla beskrivning av byggnaden, dess höjd, placering och avsedda användning.
+
+§ 6. Byggnader som liknar myndighetsbyggnader
+Det är förbjudet att uppföra byggnader som till utseende eller utformning kan förväxlas med myndighetsbyggnader, polisstationer, sjukhus, militära anläggningar eller andra offentliga institutioner utan särskilt godkännande.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel III. Markanvändning och grannhänsyn
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 7. Förbud mot byggnation på annans mark
+Det är förbjudet att bygga på mark som tillhör någon annan utan uttryckligt tillstånd från markägaren.
+
+§ 8. Begränsning av markingrepp
+På egen tomt får marken endast grävas eller sänkas max en (1) block djup, om inte särskilt tillstånd har meddelats eller om grävningen krävs för godkänd byggnation.
+
+§ 9. Solljus och utsikt
+Det är förbjudet att uppföra strukturer som väsentligt blockerar solljus till grannars tomter utan deras eller statens godkännande.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel IV. Belysning och tekniska krav
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 10. Förbud mot lysblock
+Användning av lysblock är förbjuden.
+Endast redstone-lampor får användas för belysning inom stadsgränsen.
+
+§ 11. Anslutning till elnät
+Redstone-lampor ska vara anslutna till det offentliga elnätet från vägen eller annan godkänd strömkälla.
+Frånkopplade eller olagligt anslutna lampor får inte användas.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel V. Säkerhetskrav
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 12. Nödutgångar
+Alla offentliga byggnader ska ha minst en (1) tydligt markerad nödutgång.
+Nödutgången ska vara fri från hinder och möjlig att använda i en nödsituation.
+
+§ 13. Allmän säkerhet
+Byggnader får inte utformas på ett sätt som utgör fara för allmänheten eller som försvårar utrymning vid brand eller annan olycka.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VI. Tillsyn och påföljder
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 14. Tillsyn
+Behörig myndighet har rätt att kontrollera att denna lag efterlevs och får förelägga om rättelse.
+
+§ 15. Påföljder
+Överträdelse av denna lag kan medföra:
+  1. Föreläggande om rivning eller ändring.
+  2. Tillfälligt byggstopp.
+  3. Prickar enligt brottsbalken om överträdelsen utgör brott.
+  4. Andra åtgärder som föreskrivs i landets övriga lagstiftning.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VII. Slutbestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 16. Förhållande till andra lagar
+Denna lag ska tillämpas tillsammans med övriga lagar i Avalon.
+Vid konflikt mellan bestämmelser ska den bestämmelse som ger starkast skydd för allmän ordning och säkerhet äga företräde.
+
+§ 17. Ikraftträdande
+Denna lag träder i kraft omedelbart.

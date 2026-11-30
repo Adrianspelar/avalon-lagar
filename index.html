@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avalons Lagar · Officiell lagstiftning</title>
+  <meta name="description" content="Avalons lagar – grundlagar och lagstiftning för staten Avalon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b12;
+      --bg-elevated: #0d1520;
+      --bg-card: rgba(16, 28, 42, 0.72);
+      --border: rgba(94, 184, 196, 0.18);
+      --border-strong: rgba(94, 184, 196, 0.35);
+      --text: #e8f1f5;
+      --text-muted: #8aa0b0;
+      --accent: #5eb8c4;
+      --accent-soft: rgba(94, 184, 196, 0.15);
+      --gold: #c9a86c;
+      --gold-soft: rgba(201, 168, 108, 0.15);
+      --danger: #e06c75;
+      --radius: 14px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      --font-display: "Cinzel", serif;
+      --font-body: "Inter", system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Ambient background */
+    .bg-glow {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 20% -10%, rgba(94, 184, 196, 0.12), transparent 50%),
+        radial-gradient(ellipse 60% 40% at 90% 10%, rgba(201, 168, 108, 0.08), transparent 45%),
+        radial-gradient(ellipse 50% 60% at 50% 100%, rgba(40, 80, 100, 0.15), transparent 50%);
+    }
+
+    .noise {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Layout */
+    .shell {
+      position: relative;
+      z-index: 2;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      background: rgba(7, 11, 18, 0.75);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), #3a8a96);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: #061018;
+      box-shadow: 0 0 24px rgba(94, 184, 196, 0.35);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-text strong {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+    }
+
+    .logo-text span {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .search-wrap {
+      position: relative;
+    }
+
+    .search-wrap input {
+      width: 260px;
+      max-width: 40vw;
+      padding: 0.65rem 1rem 0.65rem 2.5rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-wrap input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 0.9rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3rem;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(201, 168, 108, 0.3);
+      color: var(--gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      background: linear-gradient(180deg, #fff 30%, #a8c8d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      max-width: 560px;
+      margin: 0 auto 2rem;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .stat span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* Filters */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.75rem;
+      justify-content: center;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Grid */
+    .laws-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .law-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.4rem;
+      cursor: pointer;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(8px);
+    }
+
+    .law-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+
+    .law-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+    }
+
+    .law-card:hover::before {
+      opacity: 1;
+    }
+
+    .law-card.grundlag::before {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .law-card.grundlag:hover {
+      border-color: rgba(201, 168, 108, 0.4);
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      margin-bottom: 0.7rem;
+      font-weight: 500;
+    }
+
+    .card-tag.grund {
+      background: var(--gold-soft);
+      color: var(--gold);
+    }
+
+    .card-tag.ordinary {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .law-card h2 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.45rem;
+      line-height: 1.3;
+    }
+
+    .law-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-meta {
+      margin-top: 1rem;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* Modal / Viewer */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 8, 14, 0.72);
+      backdrop-filter: blur(6px);
+      z-index: 100;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s;
+    }
+
+    .overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .viewer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(720px, 100%);
+      height: 100%;
+      background: var(--bg-elevated);
+      border-left: 1px solid var(--border);
+      z-index: 110;
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -20px 0 60px rgba(0, 0, 0, 0.4);
+    }
+
+    .viewer.open {
+      transform: translateX(0);
+    }
+
+    .viewer-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-shrink: 0;
+    }
+
+    .viewer-header h2 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      line-height: 1.3;
+    }
+
+    .viewer-header .sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .close-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: all 0.2s;
+    }
+
+    .close-btn:hover {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+    }
+
+    .viewer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.5rem 1.75rem 3rem;
+    }
+
+    .viewer-body pre {
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* Style the law text a bit */
+    .law-content {
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    .law-content .chapter {
+      margin: 2rem 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+    }
+
+    .law-content .para {
+      margin-bottom: 1.1rem;
+    }
+
+    .law-content .para strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 4rem 1rem;
+      color: var(--text-muted);
+      grid-column: 1 / -1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1.5rem 2rem;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+
+    footer strong {
+      color: var(--text);
+      font-family: var(--font-display);
+      letter-spacing: 0.04em;
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .header-inner {
+        flex-wrap: wrap;
+      }
+      .search-wrap input {
+        width: 100%;
+        max-width: none;
+      }
+      .search-wrap {
+        width: 100%;
+        order: 3;
+      }
+      .hero {
+        padding: 3rem 0 2rem;
+      }
+      .viewer {
+        width: 100%;
+      }
+    }
+
+    /* Loading */
+    .loading {
+      display: flex;
+      justify-content: center;
+      padding: 3rem;
+      color: var(--text-muted);
+    }
+
+    .spinner {
+      width: 28px;
+      height: 28px;
+      border: 2px solid var(--border);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="noise"></div>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo" onclick="closeViewer(); return false;">
+        <div class="logo-mark">A</div>
+        <div class="logo-text">
+          <strong>Avalon</strong>
+          <span>Lagar &amp; grundlagar</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <div class="search-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <input type="search" id="search" placeholder="Sök lag eller innehåll…" autocomplete="off" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <section class="hero">
+      <div class="hero-badge">Statens lagstiftning · Avalon</div>
+      <h1>Avalons lagar</h1>
+      <p>
+        Officiell samling av grundlagar och lagar för staten Avalon.
+        Här finner du landets rättsordning, från regeringsformen till speciallagstiftning.
+      </p>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong id="stat-total">18</strong>
+          <span>Lagar</span>
+        </div>
+        <div class="stat">
+          <strong>2</strong>
+          <span>Grundlagar</span>
+        </div>
+        <div class="stat">
+          <strong>2026</strong>
+          <span>Aktuell version</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar" id="filters">
+      <button class="filter-btn active" data-filter="all">Alla</button>
+      <button class="filter-btn" data-filter="grundlag">Grundlagar</button>
+      <button class="filter-btn" data-filter="ordinary">Övriga lagar</button>
+    </div>
+
+    <div class="laws-grid" id="laws-grid">
+      <div class="loading"><div class="spinner"></div></div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Avalon</strong> · Officiell lagstiftningssamling</p>
+    <p style="margin-top:0.4rem">Presidentämbetet · Riksdagen · Avalon</p>
+  </footer>
+
+  <!-- Viewer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="viewer" id="viewer" aria-hidden="true">
+    <div class="viewer-header">
+      <div>
+        <h2 id="viewer-title">—</h2>
+        <div class="sub" id="viewer-sub"></div>
+      </div>
+      <button class="close-btn" id="close-btn" aria-label="Stäng">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="viewer-body">
+      <div class="law-content" id="viewer-content"></div>
+    </div>
+  </aside>
+
+  <script src="laws-data.js"></script>
+  <script>
+    const LAWS = [
+      {
+        id: "regeringsformen",
+        file: "Regeringsformen.txt",
+        title: "Regeringsformen",
+        subtitle: "Grundlag för Avalon",
+        category: "grundlag",
+        description: "Landets högsta rättsliga regelverk. Statsskick, presidentämbetet och riksdagen."
+      },
+      {
+        id: "yttrandefrihetsgrundlagen",
+        file: "Yttrandefrihetsgrundlagen.txt",
+        title: "Yttrandefrihetsgrundlagen",
+        subtitle: "Grundlag om yttrandefrihet",
+        category: "grundlag",
+        description: "Rätten att fritt uttrycka åsikter och kritisera staten utan repressalier."
+      },
+      {
+        id: "brottsbalken",
+        file: "Brottsbalken.txt",
+        title: "Brottsbalken",
+        subtitle: "Lag om brott, straffansvar och påföljder",
+        category: "ordinary",
+        description: "Prickbaserat straffsystem. Reglerar vilka handlingar som utgör brott i Avalon."
+      },
+      {
+        id: "polislagen",
+        file: "Polislagen.txt",
+        title: "Polislagen",
+        subtitle: "Polismyndighetens organisation och befogenheter",
+        category: "ordinary",
+        description: "Organisation, befogenheter och skyldigheter för Polismyndigheten."
+      },
+      {
+        id: "trafiklagen",
+        file: "Trafiklagen.txt",
+        title: "Trafiklagen",
+        subtitle: "Trafik, fordon, körkort och trafiksäkerhet",
+        category: "ordinary",
+        description: "Regler för trafik, fordon, körkort och trafiksäkerhet inom Avalon."
+      },
+      {
+        id: "medborgarskap",
+        file: "Medborgarskaps- och utlänningslagen.txt",
+        title: "Medborgarskaps- och utlänningslagen",
+        subtitle: "Medborgarskap, uppehållstillstånd och utvisning",
+        category: "ordinary",
+        description: "Regler om medborgarskap, uppehållstillstånd och utlänningars rättigheter."
+      },
+      {
+        id: "offentlighetslagen",
+        file: "Offentlighets och sekretesslagen.txt",
+        title: "Offentlighets- och sekretesslagen",
+        subtitle: "Allmänna handlingar och sekretess",
+        category: "ordinary",
+        description: "Insyn i statlig verksamhet och skydd av sekretessbelagda uppgifter."
+      },
+      {
+        id: "kop-konsument",
+        file: "Köp och konsumentlagen.txt",
+        title: "Köp- och konsumentlagen",
+        subtitle: "Köp, försäljning och konsumentskydd",
+        category: "ordinary",
+        description: "Regler om handel, köp, försäljning och konsumentskydd."
+      },
+      {
+        id: "foretagslagen",
+        file: "Företagslagen.txt",
+        title: "Företagslagen",
+        subtitle: "Näringsverksamhet och företagsregistrering",
+        category: "ordinary",
+        description: "Bildande, registrering och bedrivande av näringsverksamhet."
+      },
+      {
+        id: "krigslagen",
+        file: "Krigslagen.txt",
+        title: "Krigslagen",
+        subtitle: "Krig, konflikter och humanitär rätt",
+        category: "ordinary",
+        description: "Regler om krigstillstånd, konflikter och humanitär rätt."
+      },
+      {
+        id: "byggnationslagen",
+        file: "Byggnationslagen.txt",
+        title: "Byggnationslagen",
+        subtitle: "Byggnation, markanvändning och bygglov",
+        category: "ordinary",
+        description: "Regler för byggnation, markanvändning och bygglov."
+      },
+      {
+        id: "natur-miljo",
+        file: "Natur och Miljölagen.txt",
+        title: "Natur- och miljölagen",
+        subtitle: "Naturskydd och ekologisk hållbarhet",
+        category: "ordinary",
+        description: "Naturskydd, djurhållning, miljöhänsyn och ekologisk hållbarhet."
+      },
+      {
+        id: "ordningslagen",
+        file: "Ordningslagen.txt",
+        title: "Ordningslagen",
+        subtitle: "Allmän ordning och evenemang",
+        category: "ordinary",
+        description: "Allmän ordning, evenemang, sammankomster och ordningshållning."
+      },
+      {
+        id: "zon-omrade",
+        file: "Zon- och områdeslagen.txt",
+        title: "Zon- och områdeslagen",
+        subtitle: "Zoner, skyddade områden och tillträde",
+        category: "ordinary",
+        description: "Zoner, skyddade områden och tillträdesregler."
+      },
+      {
+        id: "halso",
+        file: "Hälso- och sjukvårdslagen.txt",
+        title: "Hälso- och sjukvårdslagen",
+        subtitle: "Vårdcentraler, sjukhus och vård",
+        category: "ordinary",
+        description: "Regler för vårdcentraler, sjukhus och hälso- och sjukvård."
+      },
+      {
+        id: "veterinar",
+        file: "Veterinärlagen.txt",
+        title: "Veterinärlagen",
+        subtitle: "Veterinärverksamhet och djursjukvård",
+        category: "ordinary",
+        description: "Veterinärverksamhet, djursjukvård och veterinärkliniker."
+      },
+      {
+        id: "flyglagen",
+        file: "Flyglagen.txt",
+        title: "Flyglagen",
+        subtitle: "Luftfart och flygfarkoster",
+        category: "ordinary",
+        description: "Regler om luftfart, flygning och flygfarkoster."
+      },
+      {
+        id: "inaktivitet",
+        file: "Lag om inaktivitet, återkallelse av medborgarskap och övergiven egendom.txt",
+        title: "Lag om inaktivitet m.m.",
+        subtitle: "Inaktivitet, återkallelse av medborgarskap och övergiven egendom",
+        category: "ordinary",
+        description: "Inaktivitet, återkallelse av medborgarskap och hantering av övergiven egendom."
+      }
+    ];
+
+    const grid = document.getElementById("laws-grid");
+    const searchInput = document.getElementById("search");
+    const overlay = document.getElementById("overlay");
+    const viewer = document.getElementById("viewer");
+    const viewerTitle = document.getElementById("viewer-title");
+    const viewerSub = document.getElementById("viewer-sub");
+    const viewerContent = document.getElementById("viewer-content");
+    const closeBtn = document.getElementById("close-btn");
+
+    let currentFilter = "all";
+    let currentQuery = "";
+    const contentCache = {};
+
+    function renderCards() {
+      const q = currentQuery.toLowerCase().trim();
+      const filtered = LAWS.filter(law => {
+        const matchFilter = currentFilter === "all" || law.category === currentFilter;
+        const matchQuery =
+          !q ||
+          law.title.toLowerCase().includes(q) ||
+          law.subtitle.toLowerCase().includes(q) ||
+          law.description.toLowerCase().includes(q);
+        return matchFilter && matchQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="empty-state">Inga lagar matchar sökningen.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          law => `
+        <article class="law-card ${law.category === "grundlag" ? "grundlag" : ""}" data-id="${law.id}" role="button" tabindex="0">
+          <span class="card-tag ${law.category === "grundlag" ? "grund" : "ordinary"}">
+            ${law.category === "grundlag" ? "Grundlag" : "Lag"}
+          </span>
+          <h2>${law.title}</h2>
+          <p>${law.description}</p>
+          <div class="card-meta">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>
+            Öppna lagtext
+          </div>
+        </article>
+      `
+        )
+        .join("");
+
+      grid.querySelectorAll(".law-card").forEach(card => {
+        card.addEventListener("click", () => openLaw(card.dataset.id));
+        card.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openLaw(card.dataset.id);
+          }
+        });
+      });
+    }
+
+    function formatLawText(raw) {
+      // Simple formatting: detect chapter headers and paragraphs
+      let html = "";
+      const lines = raw.replace(/\r\n/g, "\n").split("\n");
+      let inPara = false;
+      let paraBuf = [];
+
+      const flushPara = () => {
+        if (paraBuf.length) {
+          const text = paraBuf.join(" ").trim();
+          if (text) {
+            // Highlight § numbers
+            const formatted = text.replace(/(§\s*\d+[a-z]?\.?|\d+\s*§)/g, "<strong>$1</strong>");
+            html += `<div class="para">${formatted}</div>`;
+          }
+          paraBuf = [];
+        }
+      };
+
+      for (const line of lines) {
+        const trimmed = line.trim();
+        if (!trimmed) {
+          flushPara();
+          continue;
+        }
+        // Chapter / separator lines
+        if (/^═+$/.test(trimmed) || /^─+$/.test(trimmed)) {
+          flushPara();
+          continue;
+        }
+        if (/^Kapitel\s+/i.test(trimmed) || /^GRUNDLAG|^BROTTSBALKEN|^[A-ZÅÄÖ\s\-]{8,}$/.test(trimmed) && trimmed.length < 80) {
+          flushPara();
+          if (/^Kapitel/i.test(trimmed) || (trimmed === trimmed.toUpperCase() && trimmed.length > 5 && !trimmed.includes("§"))) {
+            html += `<div class="chapter">${trimmed}</div>`;
+            continue;
+          }
+        }
+        paraBuf.push(trimmed);
+      }
+      flushPara();
+      return html || `<pre>${raw}</pre>`;
+    }
+
+    function openLaw(id) {
+      const law = LAWS.find(l => l.id === id);
+      if (!law) return;
+
+      viewerTitle.textContent = law.title;
+      viewerSub.textContent = law.subtitle;
+
+      overlay.classList.add("open");
+      viewer.classList.add("open");
+      viewer.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+
+      const raw = (window.LAW_TEXTS && window.LAW_TEXTS[law.file]) || contentCache[law.file];
+      if (raw) {
+        viewerContent.innerHTML = formatLawText(raw);
+      } else {
+        viewerContent.innerHTML = `<p style="color:var(--danger)">Kunde inte ladda lagtexten för «${law.title}».</p>`;
+      }
+    }
+
+    function closeViewer() {
+      overlay.classList.remove("open");
+      viewer.classList.remove("open");
+      viewer.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    // Events
+    document.getElementById("filters").addEventListener("click", e => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentFilter = btn.dataset.filter;
+      renderCards();
+    });
+
+    searchInput.addEventListener("input", () => {
+      currentQuery = searchInput.value;
+      renderCards();
+    });
+
+    closeBtn.addEventListener("click", closeViewer);
+    overlay.addEventListener("click", closeViewer);
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeViewer();
+    });
+
+    // Init
+    document.getElementById("stat-total").textContent = LAWS.length;
+    renderCards();
+  </script>
+</body>
+</html>

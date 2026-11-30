@@ -1,0 +1,308 @@
+GRUNDLAG
+För Avalon
+
+Antagen av landets konstitutionella ordning
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 1. Statsskicket och landets grundläggande bestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Statsskick
+Landet är en republik med en president som statschef och en folkvald riksdag som lagstiftande församling.
+Landets politiska verksamhet ska bedrivas i enlighet med denna grundlag.
+
+2 § Grundlagens ställning
+Denna grundlag är landets högsta rättsliga regelverk. Samtliga lagar, beslut och offentliga verksamheter ska följa grundlagen.
+
+3 § Folkstyre
+Landets politiska makt utgår från folket genom val till riksdagen.
+
+4 § Offentliga institutioner
+Landets centrala statsorgan är:
+  1. Presidentämbetet.
+  2. Riksdagen.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 2. Presidenten
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Presidentens ställning
+Presidenten är landets statschef och högsta företrädare.
+Presidentämbetet innehas permanent av Adrian Munter.
+
+2 § Presidentens mandat
+Presidenten innehar sitt ämbete utan tidsbegränsning.
+Presidenten kan endast lämna sitt ämbete genom att:
+  1. Frivilligt säga upp sitt medborgarskap i landet.
+  2. Frivilligt överlåta presidentämbetet till en annan person.
+Ingen annan institution, organisation, politisk församling eller person har rätt att avsätta presidenten.
+
+3 § Presidentens befogenheter
+Presidenten har följande befogenheter:
+  1. Lägga fram lagförslag till riksdagen.
+  2. Godkänna eller avvisa lagförslag som riksdagen har antagit.
+  3. Bestämma när en godkänd lag ska träda i kraft.
+  4. Leda riksdagens sammanträden.
+  5. Offentligt lägga fram förslag till ändringar av grundlagen.
+  6. Godkänna eller avvisa grundlagsändringar.
+  7. Överlåta presidentämbetet frivilligt.
+
+4 § Presidentens rösträtt
+Presidenten är ordförande vid riksdagens sammanträden och leder riksdagens arbete i egenskap av mötesledare.
+Presidenten har inte automatiskt rösträtt i riksdagen och räknas inte som ett riksdagsmandat.
+
+5 § Presidentens underskrift
+En lag som har antagits av riksdagen ska skickas till presidenten för slutligt godkännande.
+Presidenten får:
+  1. Underteckna lagen.
+  2. Avvisa lagen och därmed stoppa dess införande.
+Presidenten är inte skyldig att underteckna ett lagförslag som tidigare har godkänts av riksdagen.
+
+6 § Överlåtelse av presidentämbetet
+Presidenten har rätt att när som helst frivilligt överlåta sitt ämbete till en annan person.
+Överlåtelsen ska vara uttrycklig och offentlig.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 3. Riksdagen
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Riksdagens ställning
+Riksdagen är landets lagstiftande församling och representerar landets befolkning.
+
+2 § Antal mandat
+Riksdagen ska bestå av exakt 20 mandat.
+Samtliga mandat ska tillhöra politiska partier.
+
+3 § Riksdagens uppgifter
+Riksdagen har följande uppgifter:
+  1. Behandla lagförslag från presidenten.
+  2. Rösta om lagförslag.
+  3. Behandla andra frågor som presidenten hänskjuter till riksdagen.
+  4. Rösta om grundlagsändringar enligt kapitel 8.
+
+4 § Riksdagens ordförande
+Presidenten leder riksdagens sammanträden.
+Presidenten fungerar därmed som riksdagens mötesordförande.
+
+5 § Riksdagens mandatperiod
+Riksdagens sammansättning bestäms genom allmänna val som hålls två gånger per år.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 4. Politiska partier
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Partibildning
+Varje medborgare har rätt att bilda ett politiskt parti.
+Det ska vara helt kostnadsfritt att registrera ett parti.
+
+2 § Partiledare
+Varje parti ska ha en partiledare.
+Partiledaren ansvarar för att:
+  1. Beskriva partiets politiska inriktning.
+  2. Redogöra för partiets ståndpunkter.
+  3. Utse vilka personer som ska inneha partiets mandat i riksdagen.
+  4. Lämna rekommendationer till partiets riksdagsledamöter inför omröstningar.
+
+3 § Utseende av riksdagsledamöter
+Partiledaren har rätt att själv välja vilka personer som ska inneha partiets mandat i riksdagen.
+Det finns inget krav på att samtliga ledamöter ska vara verkliga personer.
+
+4 § AI-ledamöter
+Om det inte finns tillräckligt många tillgängliga personer för att fylla riksdagens mandat får artificiell intelligens användas som riksdagsledamöter.
+AI-ledamöterna ska tillhandahållas genom statens egna tekniska system och kommunicera genom statens webbplats.
+Systemet får använda OpenAI API för att generera AI-ledamöternas resonemang och ställningstaganden.
+
+5 § AI-ledamöternas självständighet
+Varje AI-ledamot ska:
+  1. Ha tillgång till partiets politiska program.
+  2. Ta del av partiledarens rekommendation inför varje omröstning.
+  3. Självständigt ta ställning till hur den ska rösta.
+  4. Kunna rösta emot partiledarens rekommendation.
+Partiledarens instruktioner är således inte bindande för AI-ledamöterna.
+AI-ledamöterna ska rösta utifrån sina egna bedömningar inom ramen för partiets politiska inriktning.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 5. Val till riksdagen
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Valdagar
+Allmänna val till riksdagen ska hållas två gånger per år.
+Valdagen ska vara:
+  1. Första lördagen i juni.
+  2. Första lördagen i december.
+
+2 § Valets omfattning
+Valet gäller uteslutande fördelningen av riksdagens 20 mandat.
+Presidentämbetet omfattas inte av de allmänna valen.
+
+3 § Rösträtt
+Landets medborgare har rätt att delta i riksdagsval.
+
+4 § Mandatfördelning
+Riksdagens 20 mandat ska fördelas proportionellt efter partiernas andel av det totala antalet giltiga röster.
+Ett parti som erhåller:
+  • 100 procent av rösterna tilldelas 20 mandat.
+  •  50 procent av rösterna tilldelas 10 mandat.
+  •  25 procent av rösterna tilldelas  5 mandat.
+  •  10 procent av rösterna tilldelas  2 mandat.
+
+5 § Fördelning av återstående mandat
+Om mandatfördelningen resulterar i decimaler ska hela mandat först fördelas.
+Därefter ska återstående mandat tilldelas de partier som har de största decimalresterna.
+
+Exempel:
+┌──────────┬───────────┬───────────────────┐
+│ Parti    │ Röstandel │ Exakt mandatandel │
+├──────────┼───────────┼───────────────────┤
+│ Parti A  │ 52,7 %    │ 10,54             │
+│ Parti B  │ 47,3 %    │  9,46             │
+└──────────┴───────────┴───────────────────┘
+
+Parti A tilldelas 11 mandat och parti B tilldelas 9 mandat.
+Vid lika decimalrester ska en särskild lottning avgöra vilket parti som får det återstående mandatet.
+
+6 § Ny riksdag efter val
+Efter ett val har presidenten tre dagar på sig att fastställa och offentliggöra den nya riksdagens sammansättning.
+Den nyvalda riksdagen ska tillträda:
+  1. Den 1 januari efter ett decemberval.
+  2. Den 1 juli efter ett junival.
+Den tidigare riksdagen behåller sina befogenheter fram till dess att den nya riksdagen tillträder.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 6. Lagstiftningsprocessen
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Initiativ till lagstiftning
+Presidenten har ensam rätt att lägga fram lagförslag till riksdagen.
+Ett lagförslag ska offentliggöras och skickas till riksdagen för behandling.
+
+2 § Riksdagens behandling
+Riksdagen ska behandla det framlagda lagförslaget och genomföra en omröstning.
+Samtliga 20 mandat har en röst vardera.
+
+3 § Riksdagens beslut
+Ett lagförslag ska anses avslaget om minst 10 mandat röstar emot förslaget.
+Om färre än 10 mandat röstar emot förslaget ska det anses antaget av riksdagen.
+
+4 § Presidentens slutliga prövning
+När riksdagen har antagit ett lagförslag ska det återlämnas till presidenten.
+Presidenten får då välja att:
+  1. Underteckna lagförslaget.
+  2. Avvisa lagförslaget.
+Ett avvisat lagförslag får inte träda i kraft.
+
+5 § Ikraftträdande
+När presidenten undertecknar en lag ska presidenten samtidigt bestämma när lagen ska träda i kraft.
+Följande ikraftträdandedatum är tillåtna:
+  1. Första dagen i en kommande månad.
+  2. Den 1 januari nästkommande år.
+  3. Den första dagen i en månad som infaller minst tre månader efter undertecknandet, om ytterligare förberedelser krävs.
+En lag får inte träda i kraft samma dag som den undertecknas.
+
+6 § Offentliggörande
+En antagen och undertecknad lag ska offentliggöras innan den träder i kraft.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 7. Riksdagens omröstningar
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Rösträtt
+Varje riksdagsmandat har en röst.
+Presidenten har ingen automatisk rösträtt.
+
+2 § Självständiga ställningstaganden
+Varje riksdagsledamot ska självständigt ta ställning i de frågor som behandlas.
+Partiledarens rekommendationer är vägledande men inte bindande.
+
+3 § Omröstningsresultat
+Omröstningsresultatet ska offentliggöras.
+Resultatet ska redovisa:
+  1. Antalet röster för.
+  2. Antalet röster emot.
+  3. Antalet eventuella nedlagda röster.
+  4. Vilka mandat som röstade på respektive sätt.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 8. Ändring av grundlagen
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Initiativrätt
+Presidenten har ensam rätt att initiera förslag till ändringar av grundlagen.
+Ett sådant förslag ska offentliggöras innan den fortsatta processen får inledas.
+
+2 § Offentlig väntetid
+Efter att ett förslag till grundlagsändring har offentliggjorts ska en väntetid om minst två månader tillämpas.
+Under denna period ska förslaget vara offentligt tillgängligt för landets medborgare.
+
+3 § Första riksdagsbeslutet
+Efter väntetidens utgång ska riksdagen rösta om förslaget.
+För att förslaget ska godkännas krävs att minst två tredjedelar av riksdagens samtliga mandat röstar ja.
+Med 20 mandat innebär detta minst 14 ja-röster.
+
+4 § Presidentens första godkännande
+Om riksdagen godkänner förslaget ska det skickas till presidenten.
+Presidenten ska därefter godkänna eller avvisa förslaget.
+Om presidenten avvisar förslaget avslutas processen.
+
+5 § Folkomröstning
+Om presidenten godkänner förslaget ska det tas upp vid nästa allmänna val till riksdagen.
+Folket ska då få möjlighet att rösta ja eller nej till grundlagsändringen.
+Folkomröstningen ska genomföras på samma valsedel som riksdagsvalet.
+
+6 § Folkomröstningens resultat
+Om mer än 30 procent av de röstande röstar ja till förslaget ska det skickas tillbaka till riksdagen för en andra behandling.
+Om 30 procent eller färre röstar ja ska förslaget avslås.
+
+7 § Andra riksdagsbeslutet
+Vid den andra behandlingen krävs att minst tre fjärdedelar av riksdagens samtliga mandat röstar ja.
+Med 20 mandat innebär detta minst 15 ja-röster.
+Om kravet inte uppfylls avslutas processen och förslaget faller.
+
+8 § Presidentens slutliga godkännande
+Om riksdagen godkänner förslaget vid den andra behandlingen ska det återigen skickas till presidenten.
+Presidenten ska därefter fatta ett slutligt beslut.
+Om presidenten godkänner förslaget är grundlagsändringen antagen.
+Om presidenten avvisar förslaget avslutas processen.
+
+9 § Ikraftträdande av grundlagsändringar
+En godkänd grundlagsändring ska träda i kraft först efter nästa allmänna val till riksdagen.
+Fram till dess gäller den tidigare grundlagstexten.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 9. Grundlagens skydd och tillämpning
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Grundlagens bindande verkan
+Samtliga medborgare, politiska partier, riksdagsledamöter och statliga institutioner ska följa grundlagen.
+
+2 § Ogiltiga beslut
+Beslut som strider mot grundlagen får inte tillämpas.
+
+3 § Grundlagens företräde
+Vid konflikt mellan denna grundlag och annan lagstiftning ska grundlagen ha företräde.
+
+4 § Grundlagsändringar
+Ingen bestämmelse i denna grundlag får ändras på annat sätt än genom det förfarande som anges i kapitel 8.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel 10. Övergångsbestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+1 § Grundlagens ikraftträdande
+Denna grundlag träder i kraft den dag presidenten offentligt fastställer.
+
+2 § Första riksdagen
+Presidenten ansvarar för att den första riksdagen bildas och att dess mandat fördelas i enlighet med denna grundlag.
+
+3 § Presidentens ursprungliga mandat
+Adrian Munter innehar presidentämbetet när denna grundlag träder i kraft och omfattas av bestämmelserna i kapitel 2.

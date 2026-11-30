@@ -1,0 +1,251 @@
+POLISLAGEN Lag om Polismyndighetens organisation, befogenheter och skyldigheter inom staten Avalon
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel I. Allmänna bestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 1. Lagens syfte
+Denna lag reglerar Polismyndighetens organisation, uppgifter, befogenheter och skyldigheter inom Avalon.
+
+§ 2. Polismyndighetens uppdrag
+Polismyndigheten ansvarar för att:
+  1. Upprätthålla allmän ordning och säkerhet.
+  2. Förebygga och utreda brott.
+  3. Skydda medborgare och besökare.
+  4. Verkställa beslut från domstolar och behöriga myndigheter.
+  5. Övervaka att statens lagar och förordningar följs.
+  6. Hjälpa personer som befinner sig i fara.
+  7. Upprätthålla trafiksäkerheten.
+
+§ 3. Polisens opartiskhet
+Polismyndigheten ska agera opartiskt och får inte diskriminera någon på grund av politisk tillhörighet, företagsägande eller personliga relationer.
+
+§ 4. Lagstöd
+Polisens ingripanden ska alltid ha stöd i denna lag eller annan tillämplig lagstiftning.
+En polis får inte använda sina befogenheter för privata ändamål.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel II. Polismyndighetens organisation
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 5. Polismyndigheten
+Polismyndigheten är en statlig myndighet underställd Avalon.
+Myndigheten ansvarar för polisverksamheten inom statens territorium.
+
+§ 6. Rikspolischefen
+Polismyndigheten leds av en rikspolischef.
+Rikspolischefen ansvarar för myndighetens övergripande verksamhet, organisation och personal.
+
+§ 7. Polisens befattningar
+Polismyndigheten får organisera sin personal i olika befattningar, exempelvis:
+  1. Rikspolischef.
+  2. Polischef.
+  3. Kommissarie.
+  4. Inspektör.
+  5. Polisinspektör.
+  6. Polisassistent.
+  7. Aspirant.
+Polismyndigheten beslutar om befattningarnas interna ansvar och behörigheter.
+
+§ 8. Anställning
+Endast personer som godkänts av Polismyndigheten får tjänstgöra som poliser.
+Polispersonal ska ha tillräcklig kunskap om Avalons lagar och polisens befogenheter.
+
+§ 9. Polislegitimation
+Polispersonal ska kunna styrka sin tjänstgöring genom giltig polislegitimation.
+Legitimationen ska visas upp när det är möjligt och lämpligt, särskilt vid myndighetsutövning.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel III. Polisens befogenheter
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 10. Allmänna befogenheter
+Polisen har rätt att ingripa när det finns anledning att misstänka att ett brott har begåtts eller när ett ingripande krävs för att upprätthålla ordning och säkerhet.
+
+§ 11. Identifiering
+Polisen får begära att en person identifierar sig när det behövs för en brottsutredning, ett lagligt ingripande eller kontroll av personens behörighet.
+
+§ 12. Fordonskontroll
+Polisen får stoppa och kontrollera fordon för att säkerställa att trafiklagen följs.
+Polisen får bland annat kontrollera:
+  1. Körkort.
+  2. Fordonsregistrering.
+  3. Registreringsskyltar.
+  4. Fordonets trafiksäkerhet.
+  5. Förekomst av otillåten utrustning.
+
+§ 13. Kroppsvisitation och föremålskontroll
+Polisen får kontrollera en persons föremål när det finns konkreta omständigheter som motiverar kontrollen, exempelvis misstanke om brott eller behov av att hitta stulen egendom.
+Kontrollen ska begränsas till vad som är nödvändigt.
+
+§ 14. Beslag
+Polisen får ta egendom i beslag om den har betydelse för en brottsutredning, utgör brottsligt förvärvad egendom eller behövs för att förhindra fortsatt brottslighet.
+Beslaget ska dokumenteras.
+
+§ 15. Gripande
+Polisen får gripa en person som misstänks för brott när det finns lagligt stöd för ingripandet.
+Ett gripande ska dokumenteras och skälen ska kunna redovisas.
+
+§ 16. Omhändertagande
+Polisen får tillfälligt omhänderta en person när det är nödvändigt för att avvärja en omedelbar fara eller upprätthålla allmän ordning.
+Omhändertagandet får inte användas som ett alternativt fängelsestraff.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel IV. Utredning av brott
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 17. Förundersökning
+Polisen ansvarar för att utreda misstänkta brott och samla in relevant bevisning.
+
+§ 18. Bevisinsamling
+Polisen får samla in bevisning genom exempelvis:
+  1. Vittnesförhör.
+  2. Förhör med misstänkta.
+  3. Granskning av serverloggar.
+  4. Granskning av bilder och inspelningar.
+  5. Undersökning av brottsplatser.
+  6. Dokumentation av skador och förstörd egendom.
+
+§ 19. Förhör
+Polisen får kalla personer till förhör när deras uppgifter kan ha betydelse för en brottsutredning.
+Förhör ska genomföras sakligt och utan otillbörliga påtryckningar.
+
+§ 20. Dokumentation av brott
+Alla brottsmisstankar som leder till ett formellt ingripande ska dokumenteras.
+Dokumentationen ska innehålla tillgängliga uppgifter om händelsen, misstänkt person, bevisning och vidtagna åtgärder.
+
+§ 21. Överlämnande till domstol
+När en brottsutredning är färdig får ärendet överlämnas till behörig myndighet för prövning.
+Polisen får inte själv slutligt avgöra en persons skuld om ärendet enligt lag ska prövas av domstol.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel V. Användning av våld och tvång
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 22. Proportionalitetsprincipen
+Polisen får endast använda tvång när det är nödvändigt för att genomföra ett lagligt ingripande.
+Tvånget får aldrig vara mer omfattande än vad situationen kräver.
+
+§ 23. Våldsanvändning
+Polisen får använda nödvändigt och proportionerligt våld för att skydda personer, avvärja angrepp eller genomföra ett lagligt ingripande när andra metoder inte är tillräckliga.
+
+§ 24. Förbud mot övervåld
+Polispersonal får inte använda våld för att hämnas, hota, bestraffa eller skrämma personer.
+
+§ 25. Ansvar vid våldsanvändning
+Varje tillfälle då polisen använder våld ska dokumenteras och kunna granskas av behörig myndighet.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VI. Trafikpolis och utryckningsverksamhet
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 26. Trafikövervakning
+Polisen ansvarar för att övervaka trafiken och se till att trafiklagen följs.
+
+§ 27. Trafikkontroller
+Polisen får genomföra trafikkontroller och kontrollera förare, fordon och registreringsuppgifter.
+
+§ 28. Trafikspärrar
+Polisen får upprätta vägspärrar när det behövs för trafiksäkerhet, brottsbekämpning eller annan laglig myndighetsutövning.
+
+§ 29. Utryckningsfordon
+Polismyndigheten får använda utryckningsfordon utrustade med blåljus och sirener.
+Sådan utrustning får endast användas i tjänsten och när situationen motiverar det.
+
+§ 30. Utryckningskörning
+Vid utryckning ska polisen ta hänsyn till andra trafikanters säkerhet.
+Utryckningsfordon har företräde enligt trafiklagen.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VII. Allmän ordning och säkerhet
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 31. Ordningshållning
+Polisen ansvarar för att förebygga och ingripa mot störningar av allmän ordning.
+
+§ 32. Offentliga sammankomster
+Polisen får övervaka offentliga sammankomster och ingripa vid brott eller allvarliga ordningsstörningar.
+
+§ 33. Avspärrningar
+Polisen får spärra av områden vid brottsplatser, olyckor eller andra situationer där det behövs för att skydda människor eller bevara bevisning.
+
+§ 34. Efterlysning
+Polisen får efterlysa personer som är misstänkta för brott eller som ska hämtas till ett rättsligt förfarande.
+
+§ 35. Skydd av offentliga byggnader
+Polisen ansvarar för att skydda statliga byggnader och andra särskilt skyddsvärda platser.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VIII. Polisens skyldigheter och ansvar
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 36. Skyldighet att hjälpa
+Polisen ska bistå personer som behöver hjälp vid olyckor, hot, brott eller andra nödsituationer.
+
+§ 37. Skyldighet att ingripa
+Polisen ska agera när den får kännedom om allvarliga brott eller situationer som kräver omedelbara åtgärder.
+
+§ 38. Tjänstefel
+En polis som avsiktligt eller genom grov oaktsamhet missbrukar sina befogenheter kan hållas ansvarig enligt brottsbalken.
+
+§ 39. Sekretess
+Polispersonal får inte obehörigen sprida uppgifter från pågående brottsutredningar eller andra skyddade myndighetsärenden.
+
+§ 40. Tjänstgöring
+Polispersonal ska följa myndighetens interna föreskrifter och agera i enlighet med Avalons lagar.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel IX. Tillsyn och kontroll
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 41. Granskning av polisen
+Polismyndighetens verksamhet ska kunna granskas av en behörig statlig tillsynsinstans.
+
+§ 42. Klagomål
+En person får lämna klagomål mot en polis om personen anser att polisen har agerat felaktigt.
+Klagomålet ska utredas av en behörig instans.
+
+§ 43. Oberoende utredning
+Om ett klagomål gäller rikspolischefen eller en person i myndighetens högsta ledning ska granskningen genomföras av regeringen.
+
+§ 44. Åtgärder vid felaktigheter
+Om en polis har brutit mot lagen får ansvarig myndighet besluta om exempelvis:
+  1. Skriftlig erinran.
+  2. Omplacering.
+  3. Tillfällig avstängning från tjänst.
+  4. Avskedande.
+  5. Överlämnande av ärendet till domstol.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel X. Förhållande till straffsystemet
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 45. Polisens roll i pricksystemet
+Polisen ansvarar för att utreda brott och lämna underlag till behörig domstol.
+Polisen får inte godtyckligt tilldela prickar.
+
+§ 46. Verkställighet av utvisning
+När en person genom ett rättsligt beslut har uppnått 23 prickar och ska utvisas ansvarar polisen för att verkställa utvisningsbeslutet.
+
+§ 47. Dokumentation av prickar
+Polisen ska säkerställa att beslut om prickar dokumenteras och rapporteras till det register som ansvarar för pricksystemet.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel XI. Slutbestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 48. Förhållande till annan lagstiftning
+Denna lag ska tillämpas tillsammans med brottsbalken, trafiklagen, natur- och miljölagen samt övriga lagar i Avalon.
+
+§ 49. Ikraftträdande
+Denna lag träder i kraft omedelbart.

@@ -1,0 +1,225 @@
+OFFENTLIGHETS- OCH SEKRETESSLAGEN
+Lag om allmänna handlingar, insyn i statlig verksamhet och skydd av sekretessbelagda uppgifter inom staten Avalon
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel I. Allmänna bestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 1. Lagens syfte
+Denna lag ska säkerställa allmänhetens rätt till insyn i statens verksamhet samt skydda uppgifter som behöver hållas hemliga av hänsyn till enskilda personer, statens säkerhet eller pågående utredningar.
+
+§ 2. Offentlighetsprincipen
+Allmänheten har rätt att ta del av offentliga handlingar som förvaras hos statliga myndigheter.
+Offentlighetsprincipen ska vara huvudregel inom Avalon.
+
+§ 3. Tillämpningsområde
+Denna lag gäller för:
+  1. Presidentämbetet.
+  2. Riksdagen.
+  3. Polismyndigheten.
+  4. Domstolar.
+  5. Statliga myndigheter.
+  6. Statligt ägda bolag.
+  7. Andra offentliga verksamheter som staten bestämmer.
+
+§ 4. Definition av handling
+Med handling avses information som finns lagrad eller dokumenterad i exempelvis:
+  • Skriftliga dokument.
+  • Digitala filer.
+  • E-postmeddelanden.
+  • Meddelanden och protokoll.
+  • Bilder och inspelningar.
+  • Register och databaser.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel II. Allmänna handlingar
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 5. Vad som utgör en allmän handling
+En handling är allmän om den:
+  1. Förvaras hos en myndighet eller verksamhet som omfattas av denna lag.
+  2. Har inkommit till verksamheten eller upprättats där.
+
+§ 6. Registrering
+Myndigheter ska registrera inkommande och upprättade handlingar av betydelse för verksamheten.
+Registreringen ska innehålla datum, avsändare eller mottagare, ärenderubrik och eventuellt diarienummer.
+
+§ 7. Rätt att begära ut handlingar
+Varje person har rätt att begära ut allmänna handlingar.
+Den som begär ut en handling behöver normalt inte ange sitt namn eller varför handlingen efterfrågas.
+
+§ 8. Skyndsam handläggning
+En begäran om att få ta del av en offentlig handling ska behandlas så snart som möjligt.
+Myndigheten får inte utan giltig anledning fördröja utlämnandet.
+
+§ 9. Avgifter
+Offentliga handlingar ska som huvudregel lämnas ut kostnadsfritt.
+Om en begäran kräver omfattande kopiering eller särskilt arbete får en avgift tas ut enligt särskilda bestämmelser.
+
+§ 10. Digitala handlingar
+Handlingar får lämnas ut digitalt om det är möjligt och inte innebär att sekretessbelagda uppgifter röjs.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel III. Sekretess
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 11. Huvudregel om sekretess
+Uppgifter får endast sekretessbeläggas när det finns stöd i denna lag eller annan tillämplig lag.
+En myndighet får inte hemligstämpla information enbart för att den är obekväm, kritisk eller politiskt känslig.
+
+§ 12. Sekretess till skydd för privatpersoner
+Sekretess får gälla för uppgifter om enskildas:
+  1. Hemadresser.
+  2. Personnummer och identifieringsuppgifter.
+  3. Privata kontaktuppgifter.
+  4. Personliga förhållanden.
+  5. Säkerhetskänsliga uppgifter.
+
+§ 13. Sekretess inom brottsutredningar
+Uppgifter i pågående brottsutredningar får sekretessbeläggas om ett offentliggörande riskerar att:
+  1. Förstöra eller påverka bevisning.
+  2. Avslöja vittnens identitet.
+  3. Försvåra polisens arbete.
+  4. Påverka en rättslig prövning.
+  5. Utsätta någon för fara.
+
+§ 14. Sekretess för statens säkerhet
+Uppgifter om statens försvar, säkerhetssystem, skyddade anläggningar och säkerhetsrutiner får omfattas av sekretess när ett offentliggörande kan skada Avalon.
+
+§ 15. Sekretess för företag
+Statliga myndigheter får sekretessbelägga företags affärshemligheter och känsliga ekonomiska uppgifter om ett offentliggörande kan orsaka betydande skada för företaget.
+
+§ 16. Sekretess inom domstolar
+Domstolar får skydda uppgifter om enskilda personer, vittnen och säkerhetskänslig bevisning när det finns särskilda skäl.
+Domstolens beslut och motiveringar ska dock som huvudregel vara offentliga.
+
+§ 17. Sekretess för myndigheters interna säkerhet
+Uppgifter om lösenord, behörigheter, säkerhetskoder och tekniska skyddssystem får inte lämnas ut.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel IV. Begränsningar av sekretess
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 18. Sekretess ska prövas individuellt
+Varje begäran om att få ta del av en handling ska prövas individuellt.
+En myndighet får inte automatiskt hemligstämpla ett helt dokument om endast vissa uppgifter omfattas av sekretess.
+
+§ 19. Delvis utlämnande
+Om en handling innehåller både offentliga och sekretessbelagda uppgifter ska de offentliga delarna lämnas ut, om de kan skiljas från de sekretessbelagda delarna.
+
+§ 20. Tidsbegränsad sekretess
+Sekretess ska inte gälla längre än nödvändigt.
+Myndigheten ska ompröva sekretessen när förutsättningarna förändras.
+
+§ 21. Upphörande av sekretess
+När skälen för sekretess inte längre finns ska uppgifterna göras offentliga, om inget annat sekretesskydd gäller.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel V. Myndigheters skyldigheter
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 22. Dokumentationsskyldighet
+Myndigheter ska dokumentera beslut, viktiga åtgärder och ärenden som har betydelse för verksamheten.
+
+§ 23. Diarieföring
+Viktiga inkommande och utgående handlingar ska diarieföras.
+
+§ 24. Arkivering
+Myndigheter ska bevara handlingar på ett ordnat och säkert sätt.
+Handlingar får inte raderas eller förstöras i syfte att undvika offentlig insyn.
+
+§ 25. Offentlig information
+Myndigheter ska aktivt tillgängliggöra information om sin organisation, sina ansvarsområden och sin verksamhet.
+
+§ 26. Rättelse av felaktiga uppgifter
+Om en myndighet upptäcker att en offentlig handling innehåller felaktiga uppgifter ska myndigheten dokumentera rättelsen.
+Den ursprungliga handlingen får inte ändras i efterhand på ett sätt som döljer vad som tidigare stått.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VI. Särskilda bestämmelser för riksdagen och presidentämbetet
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 27. Riksdagens offentlighet
+Riksdagens protokoll, omröstningar, lagförslag och beslut ska vara offentliga.
+Undantag får göras om uppgifterna omfattas av sekretess enligt denna lag.
+
+§ 28. Offentliga omröstningar
+Riksdagens ledamöters röster ska kunna granskas av allmänheten.
+Det ska framgå vilka ledamöter som röstat ja, nej eller avstått.
+
+§ 29. Presidentämbetets handlingar
+Handlingar som rör presidentens officiella verksamhet ska som huvudregel vara offentliga.
+Privata meddelanden och personliga uppgifter omfattas inte automatiskt av offentlighetsprincipen.
+
+§ 30. Offentliga beslut
+Presidentens officiella beslut ska dokumenteras och offentliggöras, om inte sekretess gäller.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VII. Förbud mot missbruk
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 31. Otillåtet röjande
+Ingen tjänsteman får obehörigen lämna ut sekretessbelagda uppgifter.
+
+§ 32. Förbud mot sekretessmissbruk
+En myndighet eller tjänsteman får inte använda sekretess för att dölja:
+  1. Korruption.
+  2. Myndighetsmissbruk.
+  3. Olagliga beslut.
+  4. Felaktig myndighetsutövning.
+  5. Missförhållanden inom offentlig verksamhet.
+Detta hindrar inte att uppgifter som omfattas av ett självständigt sekretesskydd fortfarande skyddas.
+
+§ 33. Förstöring av handlingar
+Den som avsiktligt förstör, förfalskar eller undanröjer offentliga handlingar för att förhindra insyn eller utredning kan hållas ansvarig enligt brottsbalken.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel VIII. Överklagande och rättslig prövning
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 34. Avslag på begäran
+Om en myndighet avslår en begäran om utlämnande ska beslutet innehålla en motivering och hänvisning till tillämplig sekretessbestämmelse.
+
+§ 35. Rätt att överklaga
+Den som får avslag på en begäran om att ta del av en handling har rätt att överklaga beslutet till polismyndigheten.
+
+§ 36. Polismyndighetens prövning
+Särskilda utredningar hos polismyndigheten ska självständigt pröva om sekretess verkligen gäller.
+Polismyndigheten får besluta att handlingen ska lämnas ut helt eller delvis.
+
+§ 37. Skadestånd och ansvar
+Om en myndighet eller tjänsteman olagligen vägrar lämna ut en offentlig handling eller obehörigen röjer sekretessbelagda uppgifter kan ansvar utkrävas enligt tillämplig lagstiftning.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel IX. Tillsyn
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 38. Tillsyn över offentlighetsprincipen
+En av staten utsedd tillsynsmyndighet ska övervaka att myndigheterna följer denna lag.
+
+§ 39. Granskning
+Tillsynsmyndigheten får granska myndigheters diarier, rutiner och beslut om sekretess.
+
+§ 40. Föreläggande
+Om en myndighet inte följer lagen får tillsynsmyndigheten kräva att myndigheten rättar till bristerna.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Kapitel X. Slutbestämmelser
+═══════════════════════════════════════════════════════════════════════════════
+
+§ 41. Förhållande till andra lagar
+Denna lag ska tillämpas tillsammans med grundlagen, brottsbalken, polislagen och övrig lagstiftning i Avalon.
+Om en annan lag innehåller särskilda sekretessbestämmelser ska dessa beaktas vid prövningen.
+
+§ 42. Ikraftträdande
+Denna lag träder i kraft omedelbart.
